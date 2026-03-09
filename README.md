@@ -77,6 +77,17 @@ whatsapp-context-extractor/
 └── README.md
 ```
 
+## Use Cases
+
+- **AI Agent Memory**: Give your AI agents context from past conversations
+- **Project Documentation**: Extract decisions and tasks from chat history
+- **Knowledge Base**: Build searchable archive of important discussions
+- **Team Onboarding**: Quick context for new team members
+
+## Contributing
+
+Contributions welcome! Please open an issue or PR on GitHub.
+
 ## License
 
 MIT
