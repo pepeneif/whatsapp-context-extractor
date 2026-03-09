@@ -11,6 +11,16 @@ Extract WhatsApp chat context for AI agents with RAG. Parse exports, extract dec
 - **Store in ChromaDB** for semantic search
 - **CLI interface** for easy usage
 
+## What Makes It Unique
+
+Unlike generic WhatsApp RAG solutions, this tool is designed for **AI agent context**:
+
+- **Selective extraction**: Only important content (decisions, context, agreements)
+- **Rich metadata**: Author, date, thread/chat ID
+- **Organized by project/topic**: Index multiple chats by theme
+- **Incremental updates**: Add new messages without reprocessing everything
+- **Direct context injection**: Export to markdown for immediate AI agent use
+
 ## Installation
 
 ```bash
