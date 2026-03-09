@@ -1,0 +1,5 @@
+click
+chromadb
+python-dateutil
+requests
+python-dotenv

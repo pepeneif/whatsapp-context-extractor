@@ -1,0 +1,28 @@
+# Sample WhatsApp Chat Export
+
+[1/3/2026, 10:30:15] Jose Neif: Buenos días! Necesito que revisemos el proyecto de CryptoManager
+[1/3/2026, 10:31:02] Ai: Buenos días! Sí, dime qué necesitas
+[1/3/2026, 10:31:45] Jose Neif: Tengo varias tareas pendientes:
+- Revisar el módulo de wallets
+- Actualizar la documentación
+- Probar el nuevo feature de facturas
+[1/3/2026, 10:32:30] Ai: Perfecto,记住了. Voy a crear las tareas en el backlog
+[1/3/2026, 10:33:15] Jose Neif: Ah, y necesito que investigues DeerFlow para ver si nos sirve para los AROs
+[1/3/2026, 10:34:00] Ai: DeerFlow? Es de ByteDance, tengo que investigar. Pero hay algo importante que deberías saber
+[1/3/2026, 10:34:30] Jose Neif: Qué?
+[1/3/2026, 10:35:00] Ai: PaperClip no nos va a servir para AROs. Es muy complejo y frágil. Deberíamos construir algo propio
+[1/3/2026, 10:36:20] Jose Neif: Entendido, aprobado. Hagámoslo propio entonces
+[1/3/2026, 10:37:00] Ai: Perfecto. Empiezo con el spec. Lo subo a GitHub cuando tenga algo
+[1/3/2026, 10:38:15] Jose Neif: Buena suerte! Ah, aquí está el repo por si lo necesitas: https://github.com/bytedance/deer-flow
+[1/3/2026, 10:39:00] Ai: Gracias! Lo reviso en la tarde
+[1/3/2026, 14:22:30] Jose Neif: Hay alguna actualización?
+[1/3/2026, 14:25:00] Ai: Sí! Terminé el spec inicial. Está en /workspace/AROs/docs/SPEC.md
+[1/3/2026, 14:26:15] Jose Neif: Genial! Lo reviso ahora
+[1/3/2026, 14:30:00] Jose Neif: Me gusta mucho! Vamos a proceder con esto
+[1/3/2026, 14:31:30] Ai: 👍 confirmado
+[1/3/2026, 15:45:00] Jose Neif: Oye, una pregunta: qué tan difícil sería integrar pagos con crypto?
+[1/3/2026, 15:48:00] Ai: Depende del nivel de autonomía que quieras. Para empezar我们可以 usar BlockRun que ya tiene wallet integrada
+[1/3/2026, 15:50:00] Jose Neif: Y para algo más avanzado?
+[1/3/2026, 15:52:30] Ai: Podríamos crear un skill de blockchain con solana-cli + ethers. Docker para seguridad
+[1/3/2026, 15:55:00] Jose Neif: Me gusta la idea. Investígalo más a fondo
+[1/3/2026, 15:56:00] Ai: Okay, lo agrego a la lista de research
